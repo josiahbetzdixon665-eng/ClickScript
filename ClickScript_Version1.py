@@ -1,3 +1,5 @@
+# © 2026 josiahbetzdixon665-eng. All Rights Reserved. 
+
 # Lexer
 from dataclasses import dataclass
 
