@@ -1,7 +1,6 @@
 # ClickScript
 
 ClickScript is the programming language for **CLICK EVOLUTION**. ClickScript is still in active development.  
-Version 1 supports variables and `write` statements. Version 2 will add `while` loops, functions, arithmetic, and file imports.
 
 ## Copyright & License
 
