@@ -11,7 +11,7 @@ class Lexer:
         self.text = text
         self.pos = 0
     def tokenize(self):
-        tokens = []
+        tokens = [] 
         while self.pos < len(self.text):
             char = self.text[self.pos]
             if char.isspace():
@@ -110,7 +110,8 @@ while True:
             tokens = Lexer(user_code).tokenize()
             parser = Parser(tokens).parse_write()
             interpreter.run(parser)
-        else: pass
+        else:
+            raise SyntaxError("Syntax Error: command not found")
     except (SyntaxError, NameError) as err:
         print(f"ClickScript Error: {err}")
         print(f"ClickScript Error: User typed '{user_code}'")
