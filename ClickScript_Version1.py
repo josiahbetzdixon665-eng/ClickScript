@@ -49,6 +49,7 @@ class Lexer:
 class LetNode:
     var_name: str
     value: any
+@dataclass
 class WriteNode:
     var_name: str
 
@@ -101,10 +102,16 @@ while True:
     if user_code.strip() == "":
         continue
     try:
-        tokens = Lexer(user_code).tokenize()
-        parser = Parser(tokens).parse_let()
-        interpreter.run(parser)
-    except SyntaxError as err:
+        if user_code.strip().startswith('let'):
+            tokens = Lexer(user_code).tokenize()
+            parser = Parser(tokens).parse_let()
+            interpreter.run(parser)
+        elif user_code.strip().startswith('write'):
+            tokens = Lexer(user_code).tokenize()
+            parser = Parser(tokens).parse_write()
+            interpreter.run(parser)
+        else: pass
+    except (SyntaxError, NameError) as err:
         print(f"ClickScript Error: {err}")
         print(f"ClickScript Error: User typed '{user_code}'")
     line += 1
