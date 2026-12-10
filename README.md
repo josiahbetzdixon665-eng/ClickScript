@@ -25,4 +25,6 @@ let num = 5;
 write num;
 ```
 #### Expected Output:
+```text
 5
+```
