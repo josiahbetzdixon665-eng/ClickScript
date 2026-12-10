@@ -21,6 +21,8 @@ Version 1 includes two commands: `let` (for variable assignment) and `write` (to
 
 #### Example
 ```text
-let x = 5;
-write x;
+let num = 5;
+write num;
 ```
+#### Expected Output:
+5
