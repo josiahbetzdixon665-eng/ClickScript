@@ -27,7 +27,7 @@ Line 2: write number;
 ### What's New
 * **Added `cls` (Command):** Clears screen. Needs a semicolon at the end to function.
 * **Added `check` (Output):** Checks to make sure a conditional is **True** or **False**.
-* **Added conditional statements:** !=, ==, >, >=, <, <=.
+* **Added conditional statements:** `!=`, `==`, `>`, `>=`, `<`, `<=`.
 * **Added arithmetic:** Handles math using PEMDAS, can also handle parentheses.
 * **Added Boolean:** **True** and **False**.
 
