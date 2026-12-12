@@ -25,11 +25,11 @@ Line 2: write number;
 ## v2 *(December 11, 2026)*
 
 ### What's New
-* **Added 'cls' (Command):** Clears screen. Needs a semicolon at the end to function.
-* **Added 'check' (Output):** Checks to make sure a conditional is **True** or **False**
+* **Added `cls` (Command):** Clears screen. Needs a semicolon at the end to function.
+* **Added `check` (Output):** Checks to make sure a conditional is **True** or **False**.
 * **Added conditional statements:** !=, ==, >, >=, <, <=.
-* **Added arithmetic:** Handles math using PEMAS, can also handle parathesis.
-* **Added Boolean:** **True** and **False**
+* **Added arithmetic:** Handles math using PEMDAS, can also handle parentheses.
+* **Added Boolean:** **True** and **False**.
 
 ### Example Code
 ```text
@@ -40,8 +40,19 @@ Line 2: write number;
 True
 > write x;
 1
-> let a = 3 + x;
-> check z > a;
-False
->
+> let s = 3 + x;
+> let a = s > x;
+> check z == a;
+True
+> let b = 5 * 4 * (5 / 3) + 4 - 5;
+> write b;
+32.333333333333336
+> cls;
+```
+(32.333333333333336 is the exact number the computer gives)
+
+### Expected Output
+```text
+ClickScript Version 2 (Type 'exit' to quit)
+> 
 ```
