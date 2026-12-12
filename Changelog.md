@@ -30,6 +30,7 @@ Line 2: write number;
 * **Added conditional statements:** `!=`, `==`, `>`, `>=`, `<`, `<=`.
 * **Added arithmetic:** Handles math using PEMDAS, can also handle parentheses.
 * **Added Boolean:** **True** and **False**.
+* **`let` now supports negative numbers both as answers to expressions and numbers in the expressions.** 
 
 ### Example Code
 ```text
